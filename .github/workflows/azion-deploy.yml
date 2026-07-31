@@ -29,9 +29,9 @@ jobs:
         with:
           node-version: 22
 
-	    # If you want to change package manager, change the command below and add the necessary configurations
+      # If you want to change package manager, change the command below and add the necessary configurations
       - name: Install dependencies
-        run: npm install
+        run: yarn install
 
       - name: Install Azion CLI
         run: |

@@ -25,7 +25,7 @@ export default {
   storage: [
     {
       name: 'PartnerAI-20260731022759',
-      prefix: '20260731022752',
+      prefix: '20260731140513',
       dir: './dist',
       workloadsAccess: 'read_only'
     }
@@ -37,7 +37,7 @@ export default {
       type: 'storage',
       attributes: {
         bucket: 'PartnerAI-20260731022759',
-        prefix: '20260731022752'
+        prefix: '20260731140513'
       }
     }
   ],

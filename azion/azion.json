@@ -3,7 +3,7 @@
   "bucket": "PartnerAI-20260731022759",
   "preset": "astro",
   "env": "production",
-  "prefix": "20260731022752",
+  "prefix": "20260731140513",
   "rotate-prefix": true,
   "not-first-run": true,
   "function": [],

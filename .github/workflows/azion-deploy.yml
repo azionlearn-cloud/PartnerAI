@@ -42,8 +42,8 @@ jobs:
       - name: CLI version
         run: azion --version
 
-		# Configure a personal token in your github secrets
-		# You may create a personal token by running 'azion create personal-token'
+    # Configure a personal token in your github secrets
+    # You may create a personal token by running 'azion create personal-token'
       - name: Configure token
         run: |
           azion -t ${{ secrets.AZION_PERSONAL_TOKEN }}  

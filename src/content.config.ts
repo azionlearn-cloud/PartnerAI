@@ -8,10 +8,16 @@ const blog = defineCollection({
 	schema: z.object({
 		title: z.string(),
 		description: z.string(),
-		// Transform string to Date object
 		pubDate: z.coerce.date(),
 		updatedDate: z.coerce.date().optional(),
 		heroImage: z.string().optional(),
+		categoria: z.string().optional(),
+		tags: z.array(z.string()).optional(),
+		slug: z.string().optional(),
+		palavra_chave: z.string().optional(),
+		pergunta_geo: z.string().optional(),
+		funil: z.string().optional(),
+		tempo_leitura: z.string().optional(),
 	}),
 });
 

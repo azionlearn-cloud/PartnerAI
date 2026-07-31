@@ -27,7 +27,7 @@ jobs:
       - name: Use Node.js 20.x
         uses: actions/setup-node@v4
         with:
-          node-version: 22.12.0
+          node-version: '22.12.0'
 
 	  # If you want to change package manager, change the command below and add the necessary configurations
       - name: Install dependencies
